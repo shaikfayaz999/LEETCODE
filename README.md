@@ -12,7 +12,7 @@ My daily practice repository for data structures, algorithms, and placement prep
 
 | Total solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 3 | 3 | 0 | 0 |
+| 4 | 4 | 0 | 0 |
 
 ## Solutions
 
@@ -21,13 +21,14 @@ My daily practice repository for data structures, algorithms, and placement prep
 | 1480 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Easy | Arrays / Prefix Sum | O(n) | O(n) | [Java](Arrays/1480_RunningSum.java) | Accepted (54/54) |
 | 1929 | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | Easy | Arrays / Indexing | O(n) | O(n) | [Java](Arrays/1929_ConcatenationOfArray.java) | Completed (user confirmed) |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Arrays / HashSet | O(n) average | O(n) | [Java](Arrays/0217_ContainsDuplicate.java) | Completed (user confirmed) |
+| 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Arrays / HashMap | O(n) average | O(n) | [Java](Arrays/0001_TwoSum.java) | Locally tested (8/8) |
 
-\* Space includes output arrays for 1480 and 1929 (O(1) auxiliary); 217 uses O(n) auxiliary space for its HashSet.
+\* Space includes output arrays for 1480 and 1929 (O(1) auxiliary); 217 and 1 use O(n) auxiliary space for their hash collections.
 
 ## Daily log
 
 | Date | Easy | Medium | Total |
 | --- | ---: | ---: | ---: |
-| 2026-12-26 | 3/4 | 0/1 | 3/5 |
+| 2026-12-26 | 4/4 | 0/1 | 4/5 |
 
 Solutions are organized by topic. Each Java file is intended to be submitted independently on LeetCode.
