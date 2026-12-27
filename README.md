@@ -12,7 +12,7 @@ My daily practice repository for data structures, algorithms, and placement prep
 
 | Total solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 9 | 8 | 1 | 0 |
+| 10 | 8 | 2 | 0 |
 
 ## Solutions
 
@@ -27,14 +27,15 @@ My daily practice repository for data structures, algorithms, and placement prep
 | 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | Arrays / Two Pointers | O(n) | O(1) | [Java](Arrays/0283_MoveZeroes.java) | Locally tested (1008/1008) |
 | 136 | [Single Number](https://leetcode.com/problems/single-number/) | Easy | Arrays / XOR | O(n) | O(1) | [Java](Arrays/0136_SingleNumber.java) | Locally tested (1008/1008) |
 | 169 | [Majority Element](https://leetcode.com/problems/majority-element/) | Easy | Arrays / HashMap | O(n) average | O(n) | [Java](Arrays/0169_MajorityElement.java) | Locally tested (1008/1008) |
+| 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | Arrays / Prefix and Suffix Products | O(n) | O(n) | [Java](Arrays/0238_ProductOfArrayExceptSelf.java) | Locally tested (1008/1008) |
 
-\* Space includes output arrays for 1480 and 1929 (O(1) auxiliary); 217, 1 and 169 use O(n) auxiliary space for their hash collections; 53, 121, 283 and 136 use O(1) auxiliary space.
+\* Space includes output arrays for 1480 and 1929 (O(1) auxiliary); 217, 1 and 169 use O(n) auxiliary space for their hash collections; 53, 121, 283 and 136 use O(1) auxiliary space; 238 uses O(n) auxiliary space for prefix and suffix arrays.
 
 ## Daily log
 
 | Date | Easy | Medium | Total |
 | --- | ---: | ---: | ---: |
 | 2026-12-26 | 4/4 | 1/1 | 5/5 |
-| 2026-12-27 | 4/4 | 0/1 | 4/5 |
+| 2026-12-27 | 4/4 | 1/1 | 5/5 |
 
 Solutions are organized by topic. Each Java file is intended to be submitted independently on LeetCode.
