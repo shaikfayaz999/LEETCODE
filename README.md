@@ -12,7 +12,7 @@ My daily practice repository for data structures, algorithms, and placement prep
 
 | Total solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 6 | 5 | 1 | 0 |
+| 7 | 6 | 1 | 0 |
 
 ## Solutions
 
@@ -24,14 +24,15 @@ My daily practice repository for data structures, algorithms, and placement prep
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Arrays / HashMap | O(n) average | O(n) | [Java](Arrays/0001_TwoSum.java) | Locally tested (8/8) |
 | 53 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Medium | Arrays / Kadane's algorithm | O(n) | O(1) | [Java](Arrays/0053_MaximumSubarray.java) | Locally tested (1010/1010) |
 | 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Arrays / Greedy | O(n) | O(1) | [Java](Arrays/0121_BestTimeToBuyAndSellStock.java) | Locally tested (1008/1008) |
+| 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | Arrays / Two Pointers | O(n) | O(1) | [Java](Arrays/0283_MoveZeroes.java) | Locally tested (1008/1008) |
 
-\* Space includes output arrays for 1480 and 1929 (O(1) auxiliary); 217 and 1 use O(n) auxiliary space for their hash collections; 53 and 121 use O(1) auxiliary space.
+\* Space includes output arrays for 1480 and 1929 (O(1) auxiliary); 217 and 1 use O(n) auxiliary space for their hash collections; 53, 121 and 283 use O(1) auxiliary space.
 
 ## Daily log
 
 | Date | Easy | Medium | Total |
 | --- | ---: | ---: | ---: |
 | 2026-12-26 | 4/4 | 1/1 | 5/5 |
-| 2026-12-27 | 1/4 | 0/1 | 1/5 |
+| 2026-12-27 | 2/4 | 0/1 | 2/5 |
 
 Solutions are organized by topic. Each Java file is intended to be submitted independently on LeetCode.
