@@ -12,7 +12,7 @@ My daily practice repository for data structures, algorithms, and placement prep
 
 | Total solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 15 | 12 | 3 | 0 |
+| 16 | 13 | 3 | 0 |
 
 ## Solutions
 
@@ -33,8 +33,9 @@ My daily practice repository for data structures, algorithms, and placement prep
 | 88 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Easy | Arrays / Two Pointers | O(m+n) | O(1) | [Java](Arrays/0088_MergeSortedArray.java) | Locally tested (1008/1008) |
 | 268 | [Missing Number](https://leetcode.com/problems/missing-number/) | Easy | Arrays / Mathematical Sum | O(n) | O(1) | [Java](Arrays/0268_MissingNumber.java) | Locally tested (1007/1007) |
 | 15 | [3Sum](https://leetcode.com/problems/3sum/) | Medium | Arrays / Sorting and Two Pointers | O(n²) | O(1) pointers + sorting workspace and output | [Java](Arrays/0015_3Sum.java) | Locally tested (1008/1008) |
+| 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | Arrays / Prefix Sum | O(n) | O(1) | [Java](Arrays/0724_FindPivotIndex.java) | Locally tested (1008/1008) |
 
-\* Space includes output arrays for 1480 and 1929 (O(1) auxiliary); 217, 1 and 169 use O(n) auxiliary space for their hash collections; 53, 121, 283, 136, 26, 27, 88 and 268 use O(1) auxiliary space; 238 uses O(n) auxiliary space for prefix and suffix arrays.
+\* Space includes output arrays for 1480 and 1929 (O(1) auxiliary); 217, 1 and 169 use O(n) auxiliary space for their hash collections; 53, 121, 283, 136, 26, 27, 88, 268 and 724 use O(1) auxiliary space; 238 uses O(n) auxiliary space for prefix and suffix arrays.
 
 ## Daily log
 
@@ -43,5 +44,6 @@ My daily practice repository for data structures, algorithms, and placement prep
 | 2026-12-26 | 4/4 | 1/1 | 5/5 |
 | 2026-12-27 | 4/4 | 1/1 | 5/5 |
 | 2026-12-28–29 (Day 3) | 4/4 | 1/1 | 5/5 |
+| 2026-12-31 | 1/4 | 0/1 | 1/5 |
 
 Solutions are organized by topic. Each Java file is intended to be submitted independently on LeetCode.
